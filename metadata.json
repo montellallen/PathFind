@@ -1,0 +1,6 @@
+{
+  "name": "PathFind",
+  "description": "Career GPS & Survival Guide with Florida age-gated paths, Jacksonville cost-of-living reality metrics, and side-by-side career comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
